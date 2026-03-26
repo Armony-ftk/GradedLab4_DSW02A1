@@ -1,0 +1,36 @@
+/* 
+by: FATAKI NA
+on: 03/26/2026 
+*/
+
+#favorites {
+  height: 150px;
+  display: flex;
+  justify-content: flex-end;
+  gap: 3.5px;
+  padding: 5px;
+  border: 1px solid #ccc;
+}
+
+#pics img,
+#favorites img {
+  height: 125px;
+  width: 125px;
+  border-radius: 10%;
+  cursor: pointer;
+}
+
+#favorites img {
+  border: 3.5px solid green;
+}
+
+.tooltip {
+  position: absolute;
+  background-color: black;
+  color: white;
+  padding: 5px 8px;
+  font-size: 12px;
+  border-radius: 5px;
+  pointer-events: none;
+  display: none;
+}
